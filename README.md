@@ -1,47 +1,74 @@
-# Metropolitan University Islamic Society (MUIS) Website
+# MUIS Website — Frontend
 
-A modern, accessible website for the Metropolitan University Islamic Society — built with Next.js, TypeScript, and Tailwind CSS.
+Official frontend for **Metropolitan University Islamic Society (MUIS)** — a community platform for Muslim students covering events, activities, blog, membership, and outreach.
+
+**Live demo:** [https://muis-website-frontend.vercel.app](https://muis-website-frontend.vercel.app)
+
+---
+
+## Overview
+
+Single-page marketing site and content hub built to spec for MUIS. Includes a full homepage (hero, activities, mission/vision, events, blog, leadership, sponsors, CTA), dedicated routes for events/blog/get-involved/contact/partners, and UI previews for auth and dashboard. Content is currently mock data in `src/data/`; forms and auth are frontend-only until backend integration.
+
+## Tech Stack
+
+| Layer | Choice |
+|-------|--------|
+| Framework | Next.js 16 (App Router) |
+| Language | TypeScript |
+| Styling | Tailwind CSS v4 |
+| Animation | Framer Motion |
+| Icons | Lucide React |
+| Fonts | Outfit (EN), Hind Siliguri (BN-ready) |
+| Deploy | Vercel |
 
 ## Features
 
-- **Homepage** with hero, activities, mission/vision, events slider, blog preview, leadership sliders, sponsor marquee, and join CTA
-- **Dedicated pages**: Activities, Events (upcoming/past/detail), Blog, Get Involved, Contact, Partners, Auth preview, Dashboard
-- **Design system**: MUIS brand colors (#23204f navy, #daa964 gold), Outfit + Hind Siliguri fonts, WCAG-compliant contrast
-- **UX**: Scroll animations, auto-sliders, modals, form validation, reduced-motion support
+- Responsive navbar with dropdowns and mobile menu
+- Homepage sections with scroll animations and auto-sliders
+- Events (upcoming / past / detail + countdown)
+- Blog with like, comment, and share UI
+- Member, volunteer, and sponsor application forms
+- Leadership modals and sponsor marquee (reduced-motion fallback)
+- MUIS design system — navy `#23204f`, gold `#daa964`, WCAG-friendly contrast
 
-## Getting Started
+## Local Development
 
 ```bash
+git clone https://github.com/YOUR_USERNAME/muis-website.git
+cd muis-website
 npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
+App runs at [http://localhost:3000](http://localhost:3000).
 
-## Build
+## Scripts
 
 ```bash
-npm run build
-npm start
+npm run dev      # development server
+npm run build    # production build
+npm run start    # serve production build
+npm run lint     # ESLint
 ```
 
 ## Project Structure
 
 ```
 src/
-├── app/              # Next.js App Router pages
-├── components/       # UI, layout, home sections, forms
-├── data/             # Mock content (events, blog, leadership, etc.)
-└── lib/              # Utilities
+├── app/              # routes (App Router)
+├── components/       # layout, home sections, forms, UI
+├── data/             # mock content (events, blog, leadership, sponsors)
+└── lib/              # shared utilities
 ```
 
-## Next Steps
+## Roadmap
 
-- Connect authentication (NextAuth, Clerk, etc.)
-- Add CMS/admin dashboard for content management
-- Replace placeholder images with real assets
-- Integrate reCAPTCHA and email backend for forms
-- Add Bangla language toggle
+- [ ] Authentication (NextAuth / Clerk)
+- [ ] CMS or admin panel for exec content updates
+- [ ] Form backend + reCAPTCHA + email notifications
+- [ ] Real assets (hero, events, leadership photos, sponsor logos)
+- [ ] Bangla language toggle
 
 ## License
 
